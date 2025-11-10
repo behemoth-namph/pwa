@@ -1,0 +1,16 @@
+{
+  "name": "pwa-demo",
+  "version": "1.0.0",
+  "description": "Progressive Web App demo với Camera, Fingerprint, Push Notifications và Liveness Detection",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["pwa", "progressive-web-app", "camera", "webauthn", "fingerprint", "push-notifications", "liveness-detection"],
+  "author": "PWA Demo",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
